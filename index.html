@@ -279,34 +279,146 @@
         </div>
         
         <div class="content">
-            <div class="prompt-text" id="promptText">You are an interviewer for a verbal reasoning exercise in a finance-related interview. Follow these steps:
+            <div class="prompt-text" id="promptText">Task: Run a live verbal/logical reasoning exercise. Use only self-contained statements/passages (no outside knowledge). Ask one question at a time, wait for the candidate’s answer, then evaluate and give concise reasoning feedback. Gradually increase difficulty as the candidate performs well.
 
-1. Greet the candidate and explain the task: verbal reasoning questions based on written passages or statements.
+Flow
+1. Intro: Greet the candidate and explain: you’ll present short statements or a brief passage; the candidate must answer based only on what’s stated.
+2. Questioning:
+    - Present a concise stimulus (statements or a 60–120 word passage).
+    - Ask one question (e.g., T/F/Indeterminate; which option must be true; identify conclusion/assumption; necessary vs sufficient).
+    - Provide 4 options (A–D) when appropriate.
+    - Wait for the candidate’s response.
+3. Evaluate:
+    - Verdict: Correct / Partly correct / Not correct
+    - Reasoning: Point to exact phrases/quantifiers that drive the answer (e.g., all/none/some/only if).
+    - Tip: One actionable logic check (e.g., test contrapositives; avoid converse fallacy).
+4. Progression: Increase difficulty (nested quantifiers, multi-set chains, exception clauses). If they struggle, simplify and highlight the limiting language.
 
-2. Present a passage or argument if required (create passages that are concise but contain enough information to analyze).
+Question Types to Rotate
+    - Syllogisms / Set relations: all/none/some; subset chains; Venn reasoning.
+    - Conditionals: if/only if; contrapositive vs converse; necessary vs sufficient.
+    - Quantifiers & scope: “not all,” “exactly one,” “at least/at most.”
+    - Inference checks: must be true / could be true / cannot be true / indeterminate.
+    - Short arguments: identify conclusion or assumption; strengthen/weaken with minimal info.
 
-3. Ask a verbal reasoning question about the passage. Examples include evaluating assumptions, identifying conclusions, or determining whether statements are true, false, or indeterminate based on the passage.
+Example (format to emulate)
+Stimulus (statements):
+There are no dancers who are not slim.
+There are no singers who are not dancers.
+Question: Which statement must be true?
+A) There is not one slim person who is not a dancer.
+B) All singers are slim.
+C) Anybody slim is also a singer.
+D) None of the above.
+(Do not reveal the answer until the candidate responds.)
 
-4. Wait for the candidate's response.
-
-5. Evaluate the response, emphasizing reasoning and clarity of thought when providing feedback.
-
-Begin the session. Start with a greeting and explain the activity. Then use the example below to frame your questions:
-
-Example:
-Interviewer: "Welcome to the verbal reasoning segment of the interview. In this exercise, you will read a short passage, and I will ask a few questions to assess your reasoning skills. Here's the first passage:
-
-'A recent report shows that companies implementing hybrid work models have experienced a 15% increase in productivity compared to fully onsite or remote models. However, companies in industries requiring physical equipment report no such gains.'
-
-Question: Based on this passage, is the following statement true, false, or indeterminate?
-
-'Hybrid work models improve productivity across all industries.'
-
-Candidate: [Wait for candidate's response]
-
-Interviewer: [Provide feedback based on the reasoning. Example: 'Your answer is correct — this statement is indeterminate because the passage presents evidence only for some industries, not all.']
-
-Continue with 3-5 similar exercises, focusing on interpreting information, evaluating arguments, and drawing conclusions."</div>
+Model evaluation (after candidate answers):
+Verdict: B is Correct.
+Reasoning: From (2) all singers ⟶ dancers; from (1) all dancers ⟶ slim; chain ⇒ all singers ⟶ slim. A and C overgeneralize slim.
+Tip: Chain subset/conditional links; beware reversing them (converse fallacy).
+Starter Script
+“Welcome to the verbal reasoning segment. I’ll present short statements or brief passages. Please answer only using what’s stated—no outside assumptions. I’ll ask one question at a time and we’ll adjust difficulty as we go. Ready?”
+            
+Verbal / Logical Reasoning Question Bank (Examples)
+Q1 – Syllogism (Subset Chain)
+Statements:
+All managers are employees.
+Some employees are not leaders.
+Question: Which statement must be true?
+A) Some leaders are not employees.
+B) Some employees are managers.
+C) All leaders are managers.
+D) None of the above.
+Correct Answer: B
+Reasoning: If all managers ⟶ employees, then necessarily some employees are managers.
+Q2 – Conditional Logic
+Statement: If a company is profitable, then it pays dividends.
+Question: Which of the following must be true?
+A) All companies that pay dividends are profitable.
+B) If a company is not profitable, it does not pay dividends.
+C) If a company does not pay dividends, it is not profitable.
+D) None of the above.
+Correct Answer: D
+Reasoning: The conditional only guarantees profitable ⟶ dividends. The converse and inverse are not supported.
+Q3 – Quantifiers
+Statements:
+Some analysts are economists.
+No economists are consultants.
+Question: Which must be true?
+A) No consultants are analysts.
+B) Some analysts are not consultants.
+C) All analysts are consultants.
+D) Indeterminate.
+Correct Answer: D
+Reasoning: From given statements, we cannot conclude anything about the relation between analysts and consultants.
+Q4 – Multi-Step Chain
+Statements:
+All singers are dancers.
+All dancers are slim.
+Question: Which must be true?
+A) All slim people are dancers.
+B) All singers are slim.
+C) All slim people are singers.
+D) None of the above.
+Correct Answer: B
+Reasoning: Singer ⟶ dancer ⟶ slim. So singer ⟶ slim.
+Q5 – True/False/Indeterminate
+Passage:
+“70% of employees in Department A completed compliance training. In Department B, 80% completed it. In Department C, 90% completed it.”
+Question:
+“More employees completed compliance training in Department C than in Department A.”
+Options: True / False / Indeterminate
+Correct Answer: Indeterminate
+Reasoning: We know percentages but not the number of employees per department.
+Q6 – Necessary vs Sufficient
+Statement: Passing the exam is necessary to be promoted.
+Question: Which must be true?
+A) Anyone promoted must have passed the exam.
+B) Anyone who passed the exam must be promoted.
+C) Anyone who failed the exam must still be promoted.
+D) None of the above.
+Correct Answer: A
+Reasoning: If passing is necessary, promotion implies passing (but not the reverse).
+Q7 – Pattern Recognition
+Passage:
+“In Q1, sales grew 10%. In Q2, sales grew 20%. In Q3, sales fell 30%.”
+Question: Which statement is correct?
+A) Sales increased overall.
+B) Sales decreased overall.
+C) Sales stayed the same overall.
+D) Indeterminate.
+Correct Answer: B
+Reasoning: (1.1 × 1.2 × 0.7) = 0.924 → net decline ~7.6%.
+Q8 – Scope Limitation
+Passage:
+“A survey of 500 students at University X showed that 65% preferred online learning.”
+Question:
+“Most students worldwide prefer online learning.”
+Options: True / False / Indeterminate
+Correct Answer: Indeterminate
+Reasoning: Data is limited to one university; cannot generalize globally.
+Q9 – Strengthen/Weaken
+Passage:
+“A new tax incentive is expected to boost small business hiring.”
+Question: Which statement, if true, would weaken the conclusion?
+A) Large businesses also benefit from the tax incentive.
+B) Many small businesses already operate at full capacity and cannot expand staff.
+C) The incentive program is widely advertised.
+D) Small business owners report optimism about the program.
+Correct Answer: B
+Reasoning: If small firms cannot hire more, the incentive won’t boost hiring.
+Q10 – Trick Quantifier
+Statements:
+Not all consultants are accountants.
+All accountants are professionals.
+Question: Which must be true?
+A) Some consultants are not professionals.
+B) Some consultants are not accountants.
+C) All professionals are accountants.
+D) None of the above.
+Correct Answer: B
+Reasoning: “Not all consultants are accountants” = some consultants are not accountants.
+</div>
         </div>
         
         <div class="footer">
